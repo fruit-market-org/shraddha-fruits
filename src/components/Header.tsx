@@ -69,11 +69,11 @@ export default function Header() {
       <div id="mobile-nav" className={`mobile-nav ${open ? "is-open" : ""}`} hidden={!open}>
         <nav className="container mobile-nav__inner" aria-label="Mobile">
           {NAV_LINKS.map((l) => (
-            <Link key={l.href} href={l.href} className={`mobile-nav__link ${isActive(l.href) ? "is-active" : ""}`}>
+            <Link key={l.href} href={l.href} onClick={() => setOpen(false)} className={`mobile-nav__link ${isActive(l.href) ? "is-active" : ""}`}>
               {l.label}
             </Link>
           ))}
-          <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="btn btn--whatsapp btn--block">
+          <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" onClick={() => setOpen(false)} className="btn btn--whatsapp btn--block">
             <WhatsAppIcon size={20} /> WhatsApp Us
           </a>
         </nav>
