@@ -105,8 +105,7 @@ export const PRODUCTS: Product[] = [
     season: "Year-round · peak Aug – Feb",
     description:
       "Crisp, juicy apples sourced from trusted growing regions, graded and packed for wholesale buyers.",
-    image: "", // add e.g. "/images/products/apples.jpg"
-    accent: ["#f6d5cf", "#c21f2a"],
+    image: "/images/products/apples.jpg",
     imageAlt: "Fresh red apples",
     featured: true,
   },
@@ -193,8 +192,7 @@ export const PRODUCTS: Product[] = [
     season: "Jul – Nov",
     description:
       "Vibrant pink dragon fruit with white flesh, for buyers looking to add exotic fruit to their range.",
-    image: "", // add e.g. "/images/products/dragon-fruit.jpg"
-    accent: ["#fbd3e6", "#c2185b"],
+    image: "/images/products/dragon-fruit.jpg",
     imageAlt: "Pink dragon fruit cut in half",
   },
 ];
@@ -310,6 +308,8 @@ export const GALLERY: GalleryImage[] = [
   { src: "/images/gallery/guava-stack.jpg", alt: "A stack of guavas", width: 960, height: 1280 },
   { src: "/images/gallery/pomegranate-boxes.jpg", alt: "Trays of red pomegranates", width: 640, height: 1090 },
   { src: "/images/gallery/sitafal-box-2.jpg", alt: "Sitafal arranged in a box", width: 1280, height: 575 },
+  { src: "/images/gallery/pink-guava-cut.jpg", alt: "Pink guavas cut open in a box", width: 710, height: 1090 },
+  { src: "/images/gallery/shraddha-fruits-basket.jpg", alt: "Shraddha Fruits basket of fresh fruit", width: 1448, height: 1086 },
 ];
 
 /* ---------- Home page ---------- */
